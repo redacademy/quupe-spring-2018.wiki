@@ -7,7 +7,7 @@ Welcome to the quupe-spring-2018 wiki!
 
 1. ```git checkout develop```
 2. ```git pull --rebase origin develop```
-3. ```git checkout -b feature-my-new-feature```
+3. ```git checkout -b [your initials]-feature-my-new-feature```
 4. Make commits...
 
 #### Finishing a New Feature
